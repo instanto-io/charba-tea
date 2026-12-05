@@ -62,10 +62,10 @@ owning view is disposed. Remove the host element and release application-held
 references too. Page-wide lifecycle listeners need separate removal when their
 owner is disposed. Shared scripts remain loaded for the page lifetime.
 
-A browser scene can host the chart element inside a `DomOverlayNode`, creating
-on attach, resizing with layout, and destroying on detach. The Sarto Scene
-showcase owns that integration; this library does not depend on Sarto Scene or
-replace its portable canvas renderer.
+A browser application can host the chart element in any container, creating the
+chart on attach, resizing it when the container's layout changes, and destroying
+it on detach. The library does not prescribe a scene graph or application
+framework.
 
 ## Source and licensing
 

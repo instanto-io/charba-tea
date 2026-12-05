@@ -40,8 +40,7 @@ ownership and adaptation limits.
 ```
 
 Use this artifact instead of `org.pepstock:charba`; including both defines the
-same classes twice. The repository name is `charba-tea`; the artifact remains
-`charba-compat`. The separate upstream GWT widget distribution is not included.
+same classes twice.
 
 ## Automated snapshots
 
@@ -55,7 +54,6 @@ credentials, the inherited org POMs and the demo’s publication scope.
 All 1,742 core Java source files compile. The browser suite verifies the six
 showcase charts, Java callbacks, data changes, resizing and repeated cleanup.
 Optional plugin APIs compile but have not all been exercised in the browser.
-This is not a JVM chart renderer or a WebAssembly port.
 
 Call `Charba.enable()` before creating charts and `chart.destroy()` when the
 owning view is disposed. Remove the host element and release application-held
@@ -64,8 +62,7 @@ owner is disposed. Shared scripts remain loaded for the page lifetime.
 
 A browser application can host the chart element in any container, creating the
 chart on attach, resizing it when the container's layout changes, and destroying
-it on detach. The library does not prescribe a scene graph or application
-framework.
+it on detach.
 
 ## Source and licensing
 

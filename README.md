@@ -40,7 +40,7 @@ ownership and adaptation limits.
 ```
 
 Use this artifact instead of `org.pepstock:charba`; including both defines the
-same classes twice. The repository name is `teavm-charba`; the artifact remains
+same classes twice. The repository name is `charba-tea`; the artifact remains
 `charba-compat`. The separate upstream GWT widget distribution is not included.
 
 ## Automated snapshots
@@ -79,7 +79,7 @@ The built showcase includes a visible **Licenses and notices** link and ships th
 
 ## Quality
 
-SpotBugs runs on every build. High-priority findings fail the build, and all findings are published to [code scanning](https://github.com/instanto-io/teavm-charba/security/code-scanning). SonarQube analysis runs on `main` against the organisation's private instance; maintainers see the gate, coverage and issue counts in the workflow summary. The Sonar quality gate is advisory, so a snapshot still publishes when only that gate fails.
+SpotBugs runs on every build. High-priority findings fail the build, and all findings are published to [code scanning](https://github.com/instanto-io/charba-tea/security/code-scanning). SonarQube analysis runs on `main` against the organisation's private instance; maintainers see the gate, coverage and issue counts in the workflow summary. The Sonar quality gate is advisory, so a snapshot still publishes when only that gate fails.
 
-See [Actions](https://github.com/instanto-io/teavm-charba/actions) for the latest verification and quality summary.
+See [Actions](https://github.com/instanto-io/charba-tea/actions) for the latest verification and quality summary.
 

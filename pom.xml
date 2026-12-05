@@ -8,12 +8,12 @@
     <relativePath/>
   </parent>
   <groupId>io.instanto</groupId>
-  <artifactId>teavm-charba-parent</artifactId>
+  <artifactId>charba-tea-parent</artifactId>
   <version>0.1.0-SNAPSHOT</version>
   <packaging>pom</packaging>
   <name>Charba for TeaVM</name>
   <description>Charba for TeaVM: Java browser API and showcase</description>
-  <url>https://github.com/instanto-io/teavm-charba</url>
+  <url>https://github.com/instanto-io/charba-tea</url>
   <licenses>
     <license>
       <name>Apache-2.0</name>
@@ -21,14 +21,14 @@
     </license>
   </licenses>
   <scm>
-    <url>https://github.com/instanto-io/teavm-charba</url>
-    <connection>scm:git:https://github.com/instanto-io/teavm-charba.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com/instanto-io/teavm-charba.git</developerConnection>
+    <url>https://github.com/instanto-io/charba-tea</url>
+    <connection>scm:git:https://github.com/instanto-io/charba-tea.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/instanto-io/charba-tea.git</developerConnection>
     <tag>HEAD</tag>
   </scm>
   <!-- Snapshot publication is inherited from instanto-org-pom via instanto-teavm-pom. -->
   <properties>
-    <instanto.repository>teavm-charba</instanto.repository>
+    <instanto.repository>charba-tea</instanto.repository>
     <compat.version>0.1.0-SNAPSHOT</compat.version>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

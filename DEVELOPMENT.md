@@ -58,7 +58,7 @@ Fork pull requests need a maintainer to move the reviewed change to a trusted br
 
 After verification succeeds on `main`, the same workflow revision runs `clean deploy`
 through the shared `instanto-poms` Maven workflow. The parent chain is
-`teavm-charba-parent` → `instanto-teavm-pom` → `instanto-org-pom`; its
+`charba-tea-parent` → `instanto-teavm-pom` → `instanto-org-pom`; its
 `forgejo-instanto` snapshot repository is packages.instanto.io. The workflow needs
 `FORGEJO_PACKAGE_USER` and a package-write `FORGEJO_PACKAGE_TOKEN` (or
 `FORGEJO_PACKAGES_TOKEN`). Secrets are supplied by GitHub, never stored in the POM.
